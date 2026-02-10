@@ -1,8 +1,63 @@
+pre {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 20px;
+}
+
+.first-letter {
+    font-size: 30px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+}
+
+ul {
+    display: flex;
+}
+
+li {
+   list-style-type: none;
+   margin: 20px;
+}
+
+p {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
 
 .box-demo {
-  width: 240px;
-  height: 120px;
+  width: 340px;
+  height: 200px;
   padding: 12px;
   border: 2px solid #333;
   margin: 16px auto;
+}
+
+#section-1 {
+    border: 1px solid black;
+    margin: 30px;
+    padding: 20px;
+}
+
+#section-1 h2 {
+    background-color: #e9d87b;
+    text-align: center;
+}
+
+img {
+    width: 300px;
+    border-radius: 30px;
+}
+
+footer > p {
+    text-align: center;
+}
+
+.hero{
+    display: flex;
+    justify-content: center;
+}
+
+.hero > img {
+    width: 500px;
 }
